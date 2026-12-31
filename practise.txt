@@ -1,0 +1,7 @@
+Hi everyone
+ We are learning file i/p 
+ Using Python 
+ I love programming in PythonHi everyone
+ We are learning file i/p 
+ Using JavaScript 
+ I love programming in JavaScript

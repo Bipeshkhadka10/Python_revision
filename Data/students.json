@@ -1,0 +1,30 @@
+[
+    {
+        "student_id": 1,
+        "name": "Ram",
+        "age": 22,
+        "department": "Engineering",
+        "semester": 8,
+        "mark": {
+            "python": 99,
+            "mathematics": 100,
+            "statistics": 98,
+            "database": 99
+        },
+        "average": 99.0
+    },
+    {
+        "student_id": 2,
+        "name": "Binod Kum. Khadka",
+        "age": 48,
+        "department": "Mathematics",
+        "semester": 8,
+        "mark": {
+            "python": 100,
+            "mathematics": 98,
+            "statistics": 100,
+            "database": 98
+        },
+        "average": 99.0
+    }
+]
